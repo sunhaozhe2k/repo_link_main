@@ -1,0 +1,6 @@
+[submodule "subm/repoA"]
+	path = subm/repoA
+	url = git@github.com:sunhaozhe2k/repo_link_sub_A.git
+[submodule "subm/repoB"]
+	path = subm/repoB
+	url = git@github.com:sunhaozhe2k/repo_link_sub_B.git
